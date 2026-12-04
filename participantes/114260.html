@@ -18,7 +18,7 @@ body{
 }
 
 .contenedor{
-    max-width:900px;
+    max-width:1000px;
     margin:20px auto;
     background:white;
     padding:40px;
@@ -29,14 +29,16 @@ body{
 .encabezado{
     display:flex;
     align-items:center;
-    gap:25px;
-    margin-bottom:25px;
+    gap:30px;
+    margin-bottom:30px;
 }
 
 .logo{
-    width:110px;
-    max-width:110px;
+    width:120px;
+    max-width:120px;
     height:auto;
+    display:block;
+    flex-shrink:0;
 }
 
 .titulo{
@@ -46,25 +48,41 @@ body{
 .titulo h1{
     margin:0;
     color:#003366;
+    font-size:2.4rem;
+    line-height:1.15;
 }
 
 .titulo h2{
-    margin-top:10px;
-    font-size:1rem;
+    margin-top:12px;
+    color:#444;
+    font-size:1.1rem;
     font-weight:normal;
-    color:#555;
+    line-height:1.4;
+}
+
+p{
+    line-height:1.7;
+    text-align:left;
 }
 
 .estado{
     background:#e8f7e8;
     border-left:6px solid #198754;
     padding:20px;
-    margin:25px 0;
+    margin:30px 0 15px 0;
 }
 
 .estado h3{
     margin-top:0;
+    margin-bottom:10px;
     color:#198754;
+}
+
+.fecha-consulta{
+    text-align:right;
+    color:#666;
+    font-size:0.95rem;
+    margin-bottom:25px;
 }
 
 .tabla{
@@ -74,22 +92,46 @@ body{
 }
 
 .tabla td{
-    padding:12px;
-    border:1px solid #d9d9d9;
+    border:1px solid #d6d6d6;
+    padding:14px;
     vertical-align:top;
 }
 
 .campo{
-    font-weight:bold;
     width:35%;
-    background:#f3f3f3;
+    font-weight:bold;
+    background:#f2f2f2;
+}
+
+.iddiec{
+    margin-top:25px;
+    background:#fff4f4;
+    border-left:6px solid #c62828;
+    padding:20px;
+    text-align:center;
+}
+
+.iddiec h3{
+    margin:0;
+    color:#c62828;
+    font-size:1.6rem;
+}
+
+.leyenda{
+    margin-top:30px;
+    background:#f7f7f7;
+    border-left:5px solid #666;
+    padding:15px;
+    color:#444;
+    line-height:1.6;
 }
 
 .footer{
     margin-top:35px;
     text-align:center;
     color:#666;
-    font-size:0.9rem;
+    font-size:0.95rem;
+    line-height:1.6;
 }
 
 @media (max-width:768px){
@@ -106,6 +148,19 @@ body{
 
     .logo{
         width:90px;
+        max-width:90px;
+    }
+
+    .titulo h1{
+        font-size:2rem;
+    }
+
+    .titulo h2{
+        font-size:1rem;
+    }
+
+    .fecha-consulta{
+        text-align:left;
     }
 
 }
@@ -121,7 +176,7 @@ body{
     <div class="encabezado">
 
         <img src="../assets/UNAM_logo.png"
-             alt="UNAM"
+             alt="Universidad Nacional Autónoma de México"
              class="logo">
 
         <div class="titulo">
@@ -152,6 +207,13 @@ body{
 
     </div>
 
+    <div class="fecha-consulta">
+
+        <strong>Fecha de consulta:</strong>
+        03 de diciembre de 2026
+
+    </div>
+
     <table class="tabla">
 
         <tr>
@@ -167,7 +229,7 @@ body{
         </tr>
 
         <tr>
-            <td class="campo">Modalidad</td>
+            <td class="campo">Modalidad de la acción de formación</td>
             <td>A distancia</td>
         </tr>
 
@@ -193,10 +255,23 @@ body{
 
     </table>
 
+    <div class="iddiec">
+
+        <h3>ID.IDDIEC: 114260</h3>
+
+    </div>
+
+    <div class="leyenda">
+
+        La presente información se publica exclusivamente para fines de validación documental y deberá coincidir con los datos contenidos en la constancia emitida por la Universidad Nacional Autónoma de México.
+
+    </div>
+
     <div class="footer">
 
         Universidad Nacional Autónoma de México<br>
         Unidad de Coordinación Institucional<br>
+        Área de Proyectos Especiales<br>
         2026
 
     </div>
