@@ -209,25 +209,10 @@ p{
 
     <div class="fecha-consulta">
 
-    <strong>Fecha de consulta:</strong>
-    <span id="fechaConsulta"></span>
+        <strong>Fecha de consulta:</strong>
+        <span id="fechaConsulta"></span>
 
-</div>
-
-<script>
-
-const opciones = {
-    day: '2-digit',
-    month: 'long',
-    year: 'numeric'
-};
-
-const fecha = new Date();
-
-document.getElementById("fechaConsulta").innerHTML =
-    fecha.toLocaleDateString('es-MX', opciones);
-
-</script>
+    </div>
 
     <table class="tabla">
 
@@ -292,7 +277,25 @@ document.getElementById("fechaConsulta").innerHTML =
     </div>
 
 </div>
-    
+
+<script>
+
+window.onload = function() {
+
+    const fecha = new Date();
+
+    const opciones = {
+        day: '2-digit',
+        month: 'long',
+        year: 'numeric'
+    };
+
+    document.getElementById("fechaConsulta").textContent =
+        fecha.toLocaleDateString('es-MX', opciones);
+
+};
+
+</script>
 
 </body>
 
