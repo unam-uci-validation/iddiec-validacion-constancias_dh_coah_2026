@@ -207,12 +207,20 @@ p{
 
     </div>
 
-    <div class="fecha-consulta">
+<script>
 
-        <strong>Fecha de consulta:</strong>
-        03 de diciembre de 2026
+const opciones = {
+    day: '2-digit',
+    month: 'long',
+    year: 'numeric'
+};
 
-    </div>
+const fecha = new Date();
+
+document.getElementById("fechaConsulta").innerHTML =
+    fecha.toLocaleDateString('es-MX', opciones);
+
+</script>
 
     <table class="tabla">
 
@@ -277,6 +285,7 @@ p{
     </div>
 
 </div>
+    
 
 </body>
 
